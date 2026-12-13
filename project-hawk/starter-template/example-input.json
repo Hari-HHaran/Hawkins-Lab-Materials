@@ -1,0 +1,16 @@
+{
+  "caseId": "fictional-tech-talk",
+  "question": "Can you help with seating?",
+  "features": {
+    "ticket_price": 5,
+    "friends": 3,
+    "food": 1,
+    "travel_minutes": 35,
+    "duration": 90,
+    "weekend": 0,
+    "interest": 3,
+    "workload": 3,
+    "category": 0,
+    "prior_attendance": 2
+  }
+}

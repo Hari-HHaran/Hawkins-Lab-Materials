@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HawKins Lab · Local captain presenter</title>
+  <link rel="stylesheet" href="/presenter.css">
+  <script type="module" src="/presenter.js"></script>
+</head>
+<body>
+  <header><p>HAWKINS LAB / PRIVATE PRESENTER</p><h1>Week 01 · Machine learning</h1></header>
+  <main>
+    <output id="status" aria-live="polite"></output>
+    <div id="presenter" hidden>
+      <nav aria-label="Slide controls">
+        <button id="previous">← Previous</button>
+        <label>Slide <select id="jump"></select></label>
+        <button id="next">Next →</button>
+        <button id="project">Open projector window ↗</button>
+      </nav>
+      <div class="previews">
+        <section><h2>Current slide</h2><iframe id="current-slide" title="Current student slide"></iframe></section>
+        <section><h2>Next slide</h2><iframe id="next-slide" title="Next student slide"></iframe><p id="end" hidden>End of lesson.</p></section>
+      </div>
+      <section class="notes" aria-labelledby="slide-title">
+        <p id="duration"></p>
+        <h2 id="slide-title"></h2>
+        <dl id="notes"></dl>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

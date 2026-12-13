@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.captain-private/
+**/instructor-solutions/
+*.local
+playwright-report/
+test-results/
+student-platform/public/labs/
+student-platform/public/datasets/week-01-attendance.csv

@@ -1,0 +1,3158 @@
+{
+  "heldOut": [
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 41,
+        "duration": 60,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 57,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 54,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 2,
+        "category": 0,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 9,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 32,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 0,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 21,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 6,
+        "food": 0,
+        "travel_minutes": 46,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 5,
+        "food": 1,
+        "travel_minutes": 66,
+        "duration": 90,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 21,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 5,
+        "food": 1,
+        "travel_minutes": 50,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 3,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 20,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 28,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 20,
+        "duration": 60,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 55,
+        "duration": 60,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 34,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 67,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 26,
+        "duration": 105,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 54,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 3,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 31,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 42,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 13,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 33,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 34,
+        "duration": 105,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 30,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 59,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 51,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 30,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 56,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 27,
+        "duration": 60,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 3,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 4,
+        "food": 0,
+        "travel_minutes": 58,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 51,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 34,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 6,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 60,
+        "duration": 30,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 23,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 5,
+        "food": 1,
+        "travel_minutes": 23,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 21,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 51,
+        "duration": 165,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 44,
+        "duration": 30,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 46,
+        "duration": 90,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 32,
+        "duration": 90,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 36,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 6,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 42,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 56,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 68,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 18,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 40,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 53,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 15,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 4,
+        "food": 0,
+        "travel_minutes": 28,
+        "duration": 30,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 20,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 23,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 61,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 29,
+        "duration": 165,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 34,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 3,
+        "category": 3,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 20,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 29,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 23,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 45,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 5,
+        "food": 0,
+        "travel_minutes": 36,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 21,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 53,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 5
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 44,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 23,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 50,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 21,
+        "duration": 90,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 51,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 69,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 5
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 36,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 30,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 29,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 12,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 37,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 55,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 49,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 4,
+        "food": 0,
+        "travel_minutes": 35,
+        "duration": 30,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 31,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 31,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 40,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 11,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 36,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 32,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 66,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 45,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 56,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 15,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 27,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 36,
+        "duration": 60,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 61,
+        "duration": 165,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 32,
+        "duration": 105,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 3
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 19,
+        "duration": 60,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 31,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 73,
+        "duration": 105,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 4
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 16,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 4,
+        "food": 0,
+        "travel_minutes": 35,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 36,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 6,
+        "food": 1,
+        "travel_minutes": 20,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 26,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 24,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 51,
+        "duration": 90,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 45,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 48,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 2,
+        "category": 0,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 6,
+        "food": 0,
+        "travel_minutes": 19,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 48,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 30,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 19,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 5,
+        "food": 1,
+        "travel_minutes": 79,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 25,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 49,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 24,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 25,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 51,
+        "duration": 90,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 6,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 14,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 46,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 36,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 42,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 4,
+        "food": 0,
+        "travel_minutes": 49,
+        "duration": 60,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 20,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 14,
+        "duration": 150,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 14,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 44,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 2,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 5,
+        "food": 1,
+        "travel_minutes": 17,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 31,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 26,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 9,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 47,
+        "duration": 90,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 13,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 3,
+        "food": 0,
+        "travel_minutes": 36,
+        "duration": 75,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 18,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 6,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 50,
+        "duration": 165,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 49,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 21,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 58,
+        "duration": 60,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 16,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 65,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 61,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 2,
+        "category": 1,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 9,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 6,
+        "food": 0,
+        "travel_minutes": 33,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 5,
+        "category": 0,
+        "prior_attendance": 5
+      },
+      "prediction": 1,
+      "leafId": 23,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 47,
+        "duration": 165,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 9,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 63,
+        "duration": 150,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 51,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 17,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 5,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 35,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 2,
+        "workload": 2,
+        "category": 2,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 9,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 25,
+        "duration": 30,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 12,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 35,
+        "duration": 105,
+        "weekend": 1,
+        "interest": 4,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 16,
+        "duration": 45,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 34,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 67,
+        "duration": 90,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 21,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 25,
+        "duration": 105,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 4,
+        "category": 3,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 74,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 1,
+        "category": 3,
+        "prior_attendance": 0
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 30,
+        "friends": 2,
+        "food": 0,
+        "travel_minutes": 13,
+        "duration": 30,
+        "weekend": 0,
+        "interest": 2,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 18,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 5,
+        "category": 1,
+        "prior_attendance": 4
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 44,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 3,
+        "workload": 2,
+        "category": 3,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 8,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 65,
+        "duration": 30,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 3,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 28,
+        "duration": 30,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 43,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 45,
+        "duration": 180,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 3,
+        "category": 2,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 30,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 26,
+        "duration": 120,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 3
+      },
+      "prediction": 1,
+      "leafId": 38,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 1,
+        "food": 0,
+        "travel_minutes": 26,
+        "duration": 45,
+        "weekend": 0,
+        "interest": 5,
+        "workload": 1,
+        "category": 0,
+        "prior_attendance": 1
+      },
+      "prediction": 1,
+      "leafId": 36,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 2,
+        "food": 1,
+        "travel_minutes": 37,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 5,
+        "category": 3,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 0,
+        "friends": 3,
+        "food": 1,
+        "travel_minutes": 59,
+        "duration": 60,
+        "weekend": 0,
+        "interest": 1,
+        "workload": 1,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 0,
+      "leafId": 5,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 10,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 43,
+        "duration": 120,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 4,
+        "category": 0,
+        "prior_attendance": 5
+      },
+      "prediction": 0,
+      "leafId": 47,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 15,
+        "friends": 0,
+        "food": 0,
+        "travel_minutes": 39,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 3,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 1
+      },
+      "prediction": 0,
+      "leafId": 16,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 20,
+        "friends": 4,
+        "food": 1,
+        "travel_minutes": 54,
+        "duration": 75,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 1,
+        "category": 1,
+        "prior_attendance": 4
+      },
+      "prediction": 1,
+      "leafId": 32,
+      "actual": 1
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 1,
+        "food": 1,
+        "travel_minutes": 32,
+        "duration": 180,
+        "weekend": 1,
+        "interest": 1,
+        "workload": 4,
+        "category": 1,
+        "prior_attendance": 0
+      },
+      "prediction": 0,
+      "leafId": 13,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 5,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 58,
+        "duration": 135,
+        "weekend": 0,
+        "interest": 4,
+        "workload": 4,
+        "category": 2,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 51,
+      "actual": 0
+    },
+    {
+      "features": {
+        "ticket_price": 25,
+        "friends": 0,
+        "food": 1,
+        "travel_minutes": 22,
+        "duration": 135,
+        "weekend": 1,
+        "interest": 5,
+        "workload": 3,
+        "category": 0,
+        "prior_attendance": 2
+      },
+      "prediction": 1,
+      "leafId": 38,
+      "actual": 1
+    }
+  ],
+  "thresholds": [
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 3.5,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 3.500000238418579,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 1,
+      "leafId": 43
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 3.5,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 3.500000238418579,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 1,
+      "leafId": 23
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 2.5,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 5
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 2.500000238418579,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.5,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.5000001192092896,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 3.5
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 3.500000238418579
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 36.5,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 13
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 36.500003814697266,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 0.5,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 0.5000000596046448,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 82.5,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 82.50000762939453,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 16
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 67.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 67.00000762939453,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 3.5,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 3.500000238418579,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 67.5,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 67.50000762939453,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 27.5,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 27.500001907348633,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 3.5,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 3.500000238418579,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 22.5,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 22.500001907348633,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 4.5,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 1,
+      "leafId": 43
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 4.500000476837158,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 1,
+      "leafId": 43
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 0.5,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 0.5000000596046448,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 3.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 3.000000238418579,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 56.5,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 56.500003814697266,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 112.5,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 16
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 112.50000762939453,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 16
+    },
+    {
+      "features": {
+        "ticket_price": 27.5,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 27.500001907348633,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 0.5
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 0.5000000596046448
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.0,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    },
+    {
+      "features": {
+        "ticket_price": 5.000000476837158,
+        "friends": 2.0,
+        "food": 0.0,
+        "travel_minutes": 41.0,
+        "duration": 60.0,
+        "weekend": 1.0,
+        "interest": 1.0,
+        "workload": 5.0,
+        "category": 0.0,
+        "prior_attendance": 1.0
+      },
+      "prediction": 0,
+      "leafId": 15
+    }
+  ]
+}
